@@ -357,7 +357,7 @@ a>h1{
     flex-direction: row;
     gap: 2.5rem;
     a{
-        width: 33%; 
+        width: 30%; 
         height: 33dvb;
     }
 }

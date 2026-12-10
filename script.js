@@ -53,31 +53,31 @@ class CustomFooter extends HTMLElement {
                     
                     
 
-                        <div class="flex-direction-column">
+                        <div class="flex-direction-column" style="min-width:130px">
                             <a href="../charte-graphique.html">Charte Graphique</a>
                             <a href="../Charte-Graphique/A1Pas.html">À 1 Pas</a>
                             <a href="../Charte-Graphique/Meyris.html">Meyris</a>
                             <a href="../Charte-Graphique/TapBreizh.html">Tap Breizh</a>
                         </div>
-                        <div class="flex-direction-column">
+                        <div class="flex-direction-column" style="min-width:130px">
                             <a href="../ui-design.html">Ui Design</a>
                             <a href="../Ui-Design/Dpe.html">DPE</a>
                             <a href="../Ui-Design/Mnhn.html">MNHN</a>
                             <a href="../Ui-Design/Sinoe.html">SINOE</a>
                         </div>
-                        <div class="flex-direction-column">
+                        <div class="flex-direction-column" style="min-width:130px">
                             <a href="../motion-design.html">Motion Design</a>
                             <a href="../Motion-Design/Ctf-Vannes.html">CTF Vannes</a>
                             <a href="../Motion-Design/Mon-Univers.html">Mon Univers</a>
                             <a href="../Motion-Design/Thaky.html">Thaky</a>
                         </div>
-                        <div class="flex-direction-column">
+                        <div class="flex-direction-column" style="min-width:130px">
                             <a href="../print.html">Print</a>
                             <a href="../Print/Affiche-Cse.html">Affiche CSE</a>
                             <a href="../Print/Agile-Tour.html">Agile Tour</a>
                             <a href="../Print/Cv-Scalian.html">CV Scalian</a>
                         </div>
-                        <div class="flex-direction-column">
+                        <div class="flex-direction-column" style="min-width:130px">
                             <a href="../illustrations.html">Illustrations</a>
                             <a href="../Illustrations/Bali.html">Bali</a>
                             <a href="../Illustrations/Port-Cros.html">Port-Cros</a>
