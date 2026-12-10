@@ -7,6 +7,7 @@
     <!-- Connexion au fichier CSS -->
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../Composants/Bouton-Primaire/btn-primary.css">
+    <link rel="stylesheet" href="../Composants/Bouton-Accordeon/btn-accordeon.css">
 
  </head>
 
@@ -19,81 +20,55 @@
             {"name":"Charte Graphique","url":"../charte-graphique.html"}
         ]'>
     </custom-header>
-    <main class="flex-direction-row bloc gap40 h80">
-        <div class="w50 flex-direction-column">
-            <section class="accordion gap40">
-                <button class="accordion-header flex-direction-row justify-content-space-between" type="button" aria-expanded="true" aria-controls="diplomes-content">
-                    <h2>Meyris</h2>
-                    <span class="material-symbols-outlined accordion-arrow" style="color: var(--blue10);">keyboard_arrow_up</span>
-                </button>
-                <div class=" accordion-content">
+    <main class="flex-direction-column bloc gap40">
+        <div class="flex-direction-column">
+            <section class="flex-direction-column gap40">
+                <h2>Meyris</h2>
+                <img class="box-img" src="../Images/Meyris/Mock-up-meyris.png">
+                
+                <custom-accordeon text="Description" icon="arrow_drop_down">
                     <p>
-                        MEYRIS est une entreprise qui aide les professionnels à installer, gérer et protéger leurs systèmes informatiques.
-                        <br>
+                        MEYRIS est une entreprise qui aide les professionnels à 
+                        <span class="underligne">installer</span>, 
+                        <span class="underligne">gérer</span> et <span class="underligne">protéger</span> 
+                        leurs <span class="underligne">systèmes informatiques</span>.
+                        <br><br>
                         Pour le lancement de leur entreprise, 
-                        j'ai eu le plaisir de concevoir leur logo et de poser les bases de leur identité visuelle (couleurs et typographies).
-                    </p> 
+                        j'ai eu le plaisir de concevoir leur logo et de poser les bases de leur <span class="underligne">identité visuelle</span> (couleurs et typographies). <br><br>
+
+                        Le logo de MEYRIS repose sur une base typographique forte utilisant la Questrial de Google Fonts. 
+                        Cette police sans-serif se distingue par ses formes géométriques épurées et ses courbes très rondes,
+                        ce qui lui confère une lisibilité et une modernité naturelles. <br><br>
+
+                        Pour affirmer l'identité technologique de la marque, 
+                        j’ai découpé le "M" de manière dynamique avec des angles triangulaires. 
+                        Ce côté futuriste est renforcé par le point final du logo, 
+                        volontairement transformé en carré pour représenter un pixel. <br><br>
+
+                        L'ensemble installe une image hautement professionnelle, 
+                        solidifiée par une palette de bleus qui inspire confiance et rigueur. <br><br>
+
+                        Cette charte graphique a été volontairement pensée pour être concise et épurée. 
+                        Le client souhaitait éviter des règles trop contraignantes afin de conserver un maximum de liberté 
+                        et de flexibilité pour la conception et l'évolution future de son site internet.<br><br>
+
+                        Au final, ce document s’apparente davantage à un <span class="underligne">recueil du design</span> de l’entreprise qu’à une charte rigide. 
+                        Plutôt que de fixer des contraintes strictes, il pose les fondations graphiques de Meyris et sert de fil 
+                        conducteur visuel pour inspirer les futures créations en toute liberté.<br>
+
+                    </p>
+                </custom-accordeon>
+                
+                <div class="gap20 flex-direction-column">
+                    <img class="box-img" src="../Images/Meyris/2 - Slide 16_9 - Logo.png">
+                    <img class="box-img" src="../Images/Meyris/3 - Slide 16_9 - Déclianaisons.png">
+                    <img class="box-img" src="../Images/Meyris/4 - Slide 16_9 - déclinaison.png">
+                    <img class="box-img" src="../Images/Meyris/5 - Slide 16_9 - Déclinaisons.png">
+                    <img class="box-img" src="../Images/Meyris/7 - Slide 16_9 - Dimension.png">
+                    <img class="box-img" src="../Images/Meyris/9 - Slide 16_9 - Typographie.png">
                 </div>
             </section>           
         </div>
-        <div class="w50 flex-direction-column">
-            <section class="accordion gap40">
-                <button class="accordion-header flex-direction-row justify-content-space-between" type="button" aria-expanded="true" aria-controls="diplomes-content">
-                    <h2>Le projet</h2>
-                    <span class="material-symbols-outlined accordion-arrow" style="color: var(--blue10);">keyboard_arrow_up</span>
-                </button>
-                <div class="accordion-content">
-                    <div class="scroll-block">
-                        <div style="padding-right: 1rem;" class="gap20 flex-direction-column scroll-block">
-                            <div class="box-img">
-                                <img src="../Images/Meyris/Mock-up-meyris.png">
-                            </div>
-                            <div class="gap20 flex-direction-column">
-                                <div class="gap10 flex-direction-column">
-                                    <p>
-                                    Le logo de MEYRIS repose sur une base typographique forte utilisant la Questrial de Google Fonts. 
-                                    Cette police sans-serif se distingue par ses formes géométriques épurées et ses courbes très rondes,
-                                    ce qui lui confère une lisibilité et une modernité naturelles. <br><br>
-                                    Pour affirmer l'identité technologique de la marque, 
-                                    j’ai découpé le "M" de manière dynamique avec des angles triangulaires. 
-                                    Ce côté futuriste est renforcé par le point final du logo, 
-                                    volontairement transformé en carré pour représenter un pixel. <br><br>
-                                    L'ensemble installe une image hautement professionnelle, 
-                                    solidifiée par une palette de bleus qui inspire confiance et rigueur. <br><br>
-                                    </p>
-                                    <div class="box-img">
-                                        <img src="../Images/Meyris/2 - Slide 16_9 - Logo.png">
-                                    </div>
-                                    <div class="box-img">
-                                        <img src="../Images/Meyris/3 - Slide 16_9 - Déclianaisons.png">
-                                    </div>
-                                    <div class="box-img">
-                                        <img src="../Images/Meyris/4 - Slide 16_9 - déclinaison.png">
-                                    </div>
-                                    <div class="box-img">
-                                        <img src="../Images/Meyris/5 - Slide 16_9 - Déclinaisons.png">
-                                    </div>
-                                    <div class="box-img">
-                                        <img src="../Images/Meyris/7 - Slide 16_9 - Dimension.png">
-                                    </div>
-                                    <div class="box-img">
-                                        <img src="../Images/Meyris/9 - Slide 16_9 - Typographie.png">
-                                    </div>
-                                    <p>
-                                    <br>Cette charte graphique a été volontairement pensée pour être concise et épurée. 
-                                    Le client souhaitait éviter des règles trop contraignantes afin de conserver un maximum de liberté 
-                                    et de flexibilité pour la conception et l'évolution future de son site internet.<br><br>
-                                    Au final, ce document s’apparente davantage à un recueil du design de l’entreprise qu’à une charte rigide. 
-                                    Plutôt que de fixer des contraintes strictes, il pose les fondations graphiques de Meyris et sert de fil 
-                                    conducteur visuel pour inspirer les futures créations en toute liberté.<br>
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>           
-        </div> 
     </main>
     <custom-footer>
     </custom-footer>
@@ -102,3 +77,4 @@
 
 <script src="../script.js"></script>
 <script src="../Composants/Bouton-Primaire/btn-primary.js"></script>
+<script src="../Composants/Bouton-Accordeon/btn-accordeon.js"></script>

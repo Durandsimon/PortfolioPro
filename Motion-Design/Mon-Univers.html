@@ -7,6 +7,7 @@
     <!-- Connexion au fichier CSS -->
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../Composants/Bouton-Primaire/btn-primary.css">
+    <link rel="stylesheet" href="../Composants/Bouton-Accordeon/btn-accordeon.css">
 
  </head>
 
@@ -19,50 +20,30 @@
             {"name":"Motion Design","url":"../motion-design.html"}
         ]'>
     </custom-header>
-    <main class="flex-direction-row bloc gap40 h80">
-        <div class="w50 gap40 flex-direction-column">
-            <section class="accordion gap40">
-                <button class="accordion-header flex-direction-row justify-content-space-between" type="button" aria-expanded="true" aria-controls="diplomes-content">
-                    <h2>Mon Univers</h2>
-                    <span class="material-symbols-outlined accordion-arrow" style="color: var(--blue10);">keyboard_arrow_up</span>
-                </button>
-                <div class="accordion-content">
-                    <p>
-                        En parallèle de mes études et de mon activité professionnelle, 
-                        je développe une véritable passion pour le motion design. 
-                        Je réalise régulièrement des vidéos animées afin d’explorer de nouvelles techniques, 
-                        d’expérimenter et de perfectionner mes compétences dans ce domaine. 
-                        J’aime également partager mes créations sur les réseaux sociaux 
-                        pour faire découvrir mon travail et échanger autour de mes réalisations.
-                    </p>            
+    <main class="flex-direction-column bloc gap40">
+        <div class="gap40">
+            <section class="flex-direction-column gap40">
+                <h2>Mon Univers</h2>
+                <video class="box-video" src="../Vidéos/MonUnivers/Motions.mp4" type="video/mp4" autoplay loop muted controls></video>
+                <div class="gap10 flex-direction-column">
                     <custom-button
                         text="Mon compte TikTok"
                         href="https://www.tiktok.com/@veloutedetomates"
                         target="_blank"
                         icon="arrow_outward">
-                    </custom-button>       
-                </div>
+                    </custom-button>      
+                    <custom-accordeon text="Description" icon="arrow_drop_down">
+                        <p>
+                            En parallèle de mes études et de mon activité professionnelle, 
+                            je développe une véritable passion pour le motion design. 
+                            Je réalise régulièrement des vidéos animées afin d’explorer de nouvelles techniques, 
+                            d’expérimenter et de perfectionner mes compétences dans ce domaine. 
+                            J’aime également partager mes créations sur les réseaux sociaux 
+                            pour faire découvrir mon travail et échanger autour de mes réalisations.
+                        </p>    
+                    </custom-accordeon> 
+                </div>                
             </section>            
-        </div>
-        <div class="w50 flex-direction-column">
-            <section class="accordion gap40">
-                <button class="accordion-header flex-direction-row justify-content-space-between" type="button" aria-expanded="true" aria-controls="diplomes-content">
-                    <h2>Le projet</h2>
-                    <span class="material-symbols-outlined accordion-arrow" style="color: var(--blue10);">keyboard_arrow_up</span>
-                </button>
-                <div class="accordion-content">
-                    <div class="scroll-block">
-                        <div style="padding-right: 1rem;" class="gap20 flex-direction-column scroll-block">
-                            
-                            <div style="height: 90%;" class="gap20 flex-direction-column">
-                                <div class="box-video scroll-block">
-                                    <video src="../Vidéos/MonUnivers/Motions.mp4" type="video/mp4" autoplay loop muted controls></video>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>           
         </div>
     </main>
     <custom-footer>
@@ -71,4 +52,4 @@
 
 
 <script src="../script.js"></script>
-<script src="../Composants/Bouton-Primaire/btn-primary.js"></script>
+<script src="../Composants/Bouton-Accordeon/btn-accordeon.js"></script>

@@ -41,8 +41,48 @@ class CustomFooter extends HTMLElement {
         this.innerHTML = `
             <footer class="footer">
 
-                <div style="margin:1rem 0rem 1rem 0rem">
-                    <p>Portfolio 2026</p>
+                
+
+                <div class="gap10 flex-direction-column"  style="
+                margin:1rem 0rem 1rem 0rem;
+                ">
+                    <a href="../index.html">Portfolio 2026</a>
+                    <div class="gap20" style="
+                    flex-direction: row;
+                    flex-wrap: wrap;">
+                    
+                    
+
+                        <div class="flex-direction-column">
+                            <a href="../charte-graphique.html">Charte Graphique</a>
+                            <a href="../Charte-Graphique/A1Pas.html">À 1 Pas</a>
+                            <a href="../Charte-Graphique/Meyris.html">Meyris</a>
+                            <a href="../Charte-Graphique/TapBreizh.html">Tap Breizh</a>
+                        </div>
+                        <div class="flex-direction-column">
+                            <a href="../ui-design.html">Ui Design</a>
+                            <a href="../Ui-Design/Dpe.html">DPE</a>
+                            <a href="../Ui-Design/Mnhn.html">MNHN</a>
+                            <a href="../Ui-Design/Sinoe.html">SINOE</a>
+                        </div>
+                        <div class="flex-direction-column">
+                            <a href="../motion-design.html">Motion Design</a>
+                            <a href="../Motion-Design/Ctf-Vannes.html">CTF Vannes</a>
+                            <a href="../Motion-Design/Mon-Univers.html">Mon Univers</a>
+                            <a href="../Motion-Design/Thaky.html">Thaky</a>
+                        </div>
+                        <div class="flex-direction-column">
+                            <a href="../print.html">Print</a>
+                            <a href="../Print/Affiche-Cse.html">Affiche CSE</a>
+                            <a href="../Print/Agile-Tour.html">Agile Tour</a>
+                            <a href="../Print/Cv-Scalian.html">CV Scalian</a>
+                        </div>
+                        <div class="flex-direction-column">
+                            <a href="../illustrations.html">Illustrations</a>
+                            <a href="../Illustrations/Bali.html">Bali</a>
+                            <a href="../Illustrations/Port-Cros.html">Port-Cros</a>
+                        </div>
+                    </div>
                 </div>
                 <div>
                     <img src="../Images/-fonctionnement-/Triangle.svg">
@@ -57,57 +97,5 @@ class CustomFooter extends HTMLElement {
 customElements.define("custom-footer", CustomFooter);
 
 
-// déroulant
 
-
-document.querySelectorAll(".accordion").forEach((accordion) => {
-    const header = accordion.querySelector(".accordion-header");
-    const content = accordion.querySelector(".accordion-content");
-
-    if (!header || !content) return;
-
-    const mobile = window.matchMedia("(max-width: 768px)");
-
-    // Fermé par défaut sur mobile
-    if (mobile.matches) {
-        accordion.classList.add("is-closed");
-    }
-
-    function updateAccordion() {
-        if (mobile.matches) {
-            const isClosed = accordion.classList.contains("is-closed");
-
-            header.setAttribute("aria-expanded", !isClosed);
-            content.hidden = isClosed;
-        } else {
-            accordion.classList.remove("is-closed");
-            content.hidden = false;
-            header.setAttribute("aria-expanded", "true");
-        }
-    }
-
-    header.addEventListener("click", () => {
-        if (!mobile.matches) return;
-
-        const isClosed = accordion.classList.contains("is-closed");
-
-        // Ferme tous les autres accordéons
-        document.querySelectorAll(".accordion").forEach((other) => {
-            if (other === accordion) return;
-
-            other.classList.add("is-closed");
-            other.querySelector(".accordion-content").hidden = true;
-            other.querySelector(".accordion-header")
-                .setAttribute("aria-expanded", "false");
-        });
-
-        // Ouvre ou ferme l'accordéon cliqué
-        accordion.classList.toggle("is-closed", !isClosed);
-        content.hidden = isClosed;
-        header.setAttribute("aria-expanded", isClosed);
-    });
-
-    updateAccordion();
-    mobile.addEventListener("change", updateAccordion);
-});
 

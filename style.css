@@ -28,11 +28,8 @@
 body {
     font-family: "Host Grotesk", sans-serif;
     background-color: var(--blue90);
-    min-height: 100dvh;
-    overflow: hidden;
-    margin-right: 10%;
-    margin-left: 10%;
-    background-image: url('./Images/-fonctionnement-/fondGrain.png');
+    margin-right: 5%;
+    margin-left: 5%;
     background-size: cover;       /* Adapte l'image à la taille de l'écran sans déformation */
     background-position: center;  /* Centre l'image */
     background-repeat: no-repeat;
@@ -117,6 +114,11 @@ a>h1{
     gap: 2.5rem;
 }
 
+.gap80{
+    display: flex;
+    gap:5rem;
+}
+
 .flex-direction-column{
     display: flex;
     flex-direction: column;
@@ -179,13 +181,18 @@ a>h1{
 
 .footer {
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     justify-content: space-between;
 
+    border-top: 1px solid var(--blue10);
+    margin-top: 4dvh;
+
     width: 100%;
-    height: 8dvh;
     img{
         width: 1dvh;
+    }
+    a:hover{
+        text-decoration: underline;
     }
 }
 
@@ -330,11 +337,10 @@ a>h1{
 }
 
 .box-img{
-    border: 1px solid var(--blue30);
-    img{
-        width: 100%;
-        height: 100%;
-    }
+    border: 2px solid var(--blue30);
+    width: 100%;
+    height: 100%;
+
 }
 
 .box-video{
@@ -342,92 +348,19 @@ a>h1{
     justify-content: center;
     max-width: 100%;
     max-height: 100%;   
-    video{
-        max-width: 100%;
-        max-height: 100%;
-        border: 1px solid var(--blue30);
-    }
+    border: 2px solid var(--blue30);
 }
 
-/* menu déroulant */
-/* SECTION ACCORDÉON */
-.accordion {
-    display: flex;
-    flex-direction: column;
-}
 
-/* EN-TÊTE CLIQUABLE */
-.accordion-header {
+.box-triple{
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-
-    width: 100%;
-    padding: 0;
-
-    background: transparent;
-    border: none;
-
-    color: inherit;
-    font: inherit;
-    text-align: left;
-
-    cursor: pointer;
+    gap: 2.5rem;
+    a{
+        width: 33%; 
+        height: 33dvb;
+    }
 }
-
-/* TITRE */
-.accordion-header h2 {
-    margin: 0;
-}
-
-/* FLÈCHE */
-.accordion-arrow {
-    flex-shrink: 0;
-    color: var(--blue10);
-    display: none;
-
-    transition: transform 0.3s ease;
-}
-
-/* CONTENU OUVERT */
-.accordion-content {
-    display: grid;
-    grid-template-rows: 1fr;
-    gap: 1rem;
-    opacity: 1;
-    transition:
-        grid-template-rows 0.35s ease,
-        opacity 0.25s ease;
-}
-
-/* Nécessaire pour permettre au contenu de se réduire */
-.accordion-content > * {
-    min-height: 0;
-    overflow: hidden;
-}
-
-/* CONTENU FERMÉ */
-.accordion.is-closed .accordion-content {
-    grid-template-rows: 0fr;
-    opacity: 0;
-    pointer-events: none;
-    
-    display: none !important;
-}
-
-/* FLÈCHE ORIENTÉE VERS LA GAUCHE LORSQUE LA SECTION EST FERMÉE */
-.accordion.is-closed .accordion-arrow {
-    transform: rotate(-180deg);
-}
-
-/* ACCESSIBILITÉ CLAVIER */
-.accordion-header:focus-visible {
-    outline: 2px solid var(--blue10);
-    outline-offset: 4px;
-    border-radius: 4px;
-}
-
 
 
 /* RESPONSIVE MOBILE */
@@ -471,10 +404,6 @@ a>h1{
     }
 
     .header{
-        height: 6dvh;
-    }
-
-    .footer{
         height: 6dvh;
     }
 
@@ -544,30 +473,20 @@ a>h1{
         }
     }
 
+    .box-triple{
+        flex-direction: column;
+        gap: 1.25rem;
+        a{
+            width: 100%; 
+            height: 33dvb;
+        }
+    }
+
     .bloc{
         display: flex;
         flex-direction: column;
     }
-    
-    .accordion-arrow {
-        display: inline-block;
-    }
 
-    .accordion-header {
-        cursor: pointer;
-    }
-
-    .accordion.is-closed .accordion-content {
-        display: none !important;
-    }
-
-    .accordion-content{
-        padding: 1rem;
-    }
-
-    .accordion{
-        gap: 0.5rem;
-    }
 
     /* scroll block */
     .scroll-block{
@@ -578,7 +497,7 @@ a>h1{
 
 
 
-@media screen and (max-width: 768px) and (orientation: landscape) {
+/* @media screen and (max-width: 768px) and (orientation: landscape) {
     .block-landscape{
         display: flex;
         position: fixed;
@@ -592,4 +511,4 @@ a>h1{
         background: var(--blue90);
         z-index: 99999;
     }
-}
+} */

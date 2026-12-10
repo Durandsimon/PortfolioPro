@@ -7,6 +7,7 @@
     <!-- Connexion au fichier CSS -->
     <link rel="stylesheet" href="../style.css">
     <link rel="stylesheet" href="../Composants/Bouton-Primaire/btn-primary.css">
+    <link rel="stylesheet" href="../Composants/Bouton-Accordeon/btn-accordeon.css">
 
  </head>
 
@@ -19,52 +20,26 @@
             {"name":"Print","url":"../print.html"}
         ]'>
     </custom-header>
-    <main class="flex-direction-row bloc gap40 h80">
-        <div class="w50 flex-direction-column">
-            <section class="accordion gap40">
-                <button class="accordion-header flex-direction-row justify-content-space-between" type="button" aria-expanded="true" aria-controls="diplomes-content">
-                    <h2>Agile Tour</h2>
-                    <span class="material-symbols-outlined accordion-arrow" style="color: var(--blue10);">keyboard_arrow_up</span>
-                </button>
-                <div class="accordion-content">
+    <main class="flex-direction-column bloc gap40">
+        <div>
+            <section class="flex-direction-column gap40">
+                <h2>Agile Tour</h2>
+                <img class="box-img" src="../Images/AgileTour/Mock-up-Agile-tour.jpg">
+                <custom-accordeon text="Description" icon="arrow_drop_down">
                     <p>
                         En novembre 2024, Scalian a participé à l’Agile Tour Rennes, un événement dédié aux méthodes agiles. 
                         À cette occasion, j’ai été chargé de concevoir une affiche pour promouvoir l’événement en interne et proposer 
-                        un support à faire gagner aux visiteurs sur le stand de Scalian lors de l’événement.
-                    </p>           
-                </div>
-            </section>           
-        </div>
-        <div class="w50 flex-direction-column">
-            <section class="accordion gap40">
-                <button class="accordion-header flex-direction-row justify-content-space-between" type="button" aria-expanded="true" aria-controls="diplomes-content">
-                    <h2>Le projet</h2>
-                    <span class="material-symbols-outlined accordion-arrow" style="color: var(--blue10);">keyboard_arrow_up</span>
-                </button>
-                <div class="accordion-content">
-                    <div class="scroll-block">
-                        <div style="padding-right: 1rem;" class="gap20 flex-direction-column scroll-block">
-                            <div class="box-img">
-                                <img src="../Images/AgileTour/Mock-up-Agile-tour.jpg">
-                            </div>
-                            <div class="gap20 flex-direction-column">
-                                <div class="gap10 flex-direction-column">
-                                    <p>
-                                        La création de cette affiche devait intégrer trois éléments imposés : 
-                                        le slogan « Tous ensemble, des gardiens du monde merveilleux de l’agilité », la date de l’événement et le logo de Scalian. <br><br>
-                                        Pour le reste, j’avais carte blanche. J’ai choisi d’explorer l’univers du « monde merveilleux » 
-                                        à travers un arc-en-ciel qui guide le regard vers une faille spatiale circulaire, 
-                                        comme une porte vers un autre monde. Les couleurs occupent une place centrale dans la composition 
-                                        afin de renforcer cet univers fantastique et immersif.
-                                    <br><br>
-                                    </p>
-                                    <div class="box-img">
-                                        <img src="../Images/AgileTour/Visuel.png">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                        un support à faire gagner aux visiteurs sur le stand de Scalian lors de l’événement.<br><br>
+
+                        La création de cette affiche devait intégrer trois éléments imposés : 
+                        le slogan « Tous ensemble, des gardiens du monde merveilleux de l’agilité », la date de l’événement et le logo de Scalian. <br><br>
+                        Pour le reste, j’avais carte blanche. J’ai choisi d’explorer l’univers du « monde merveilleux » 
+                        à travers un arc-en-ciel qui guide le regard vers une faille spatiale circulaire, 
+                        comme une porte vers un autre monde. Les couleurs occupent une place centrale dans la composition afin de renforcer cet univers fantastique et immersif.
+                    </p>      
+                </custom-accordeon> 
+                <div class="gap20 flex-direction-column">
+                    <img class="box-img" src="../Images/AgileTour/Visuel.png">
                 </div>
             </section>           
         </div>
@@ -76,3 +51,4 @@
 
 <script src="../script.js"></script>
 <script src="../Composants/Bouton-Primaire/btn-primary.js"></script>
+<script src="../Composants/Bouton-Accordeon/btn-accordeon.js"></script>
