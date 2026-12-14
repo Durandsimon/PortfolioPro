@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Connexion au fichier CSS -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../Composants/Bouton-Primaire/btn-primary.css">
+    <link rel="stylesheet" href="../Composants/Bouton-Accordeon/btn-accordeon.css">
+
+ </head>
+
+
+
+<body>
+    <custom-header
+        breadcrumb='[
+            {"name":"Home","url":"../index.html"},
+            {"name":"Charte Graphique","url":"../charte-graphique.html"}
+        ]'>
+    </custom-header>
+    <main class="flex-direction-column bloc gap40">
+        <div>
+            <section class="flex-direction-column gap40">
+                <h2>Piuma</h2>
+                <img class="box-img" src="../Images/Piuma/mock up logo.png">
+
+            <div class="gap10 flex-direction-column">
+                <custom-accordeon text="Description" icon="arrow_drop_down">
+                    <div class="flex-direction-column gap20">
+                        <p>
+                            J'ai réalisé le projet Piuma en première année de master, dans le cadre d'un creative lab. 
+                            L'objectif de cet événement était de repenser l'identité visuelle et le packaging d'une variété de pâtes spécifique.<br><br>
+                            Ayant eu l'opportunité de travailler sur les penne rigate, j'ai imaginé une marque entièrement dédiée à ce format. 
+                            Le nom Piuma (« plume » en italien) fait directement référence à l'étymologie de la penne. Le logotype s'inspire ainsi de sa silhouette biseautée, 
+                            rappelant la pointe d'un stylo-plume.<br><br>
+                            Pour prolonger cet univers, j'ai conçu un packaging habillé de tracés dynamiques et d'éléments géométriques traités uniquement en contours.
+                        </p>
+                    </div> 
+                </custom-accordeon>
+            </div>
+                    
+
+
+                <div class="gap20 flex-direction-column">
+                    <img class="box-img" src="../Images/Piuma/Photo 1.jpg">
+                    <img class="box-img" src="../Images/Piuma/Photo 2.jpg">
+                    <img class="box-img" src="../Images/Piuma/Photo 5.jpg">
+                    <img class="box-img" src="../Images/Piuma/Photo 6.jpg">
+                    <img class="box-img" src="../Images/Piuma/Photo 7.jpg">
+
+                    <custom-accordeon text="Plus d'informations" icon="arrow_drop_down">
+                        <p>
+                            Vous pouvez retrouver ci-dessous les esquisses que j'ai réaliser afin d'obtenir ce packaging ainsi que les patrons utilisés.
+                        </p> 
+                    </custom-accordeon>
+                
+                    <img class="box-img" src="../Images/Piuma/Recherche.jpg">
+                    <img class="box-img" style="background-color: var(--blue100);" src="../Images/Piuma/patron 1.png">
+                    <img class="box-img" style="background-color: var(--blue100);" src="../Images/Piuma/patron 2.png">
+                    <img class="box-img" style="background-color: var(--blue100);" src="../Images/Piuma/patron 3.png">
+            </section>
+        </div>
+
+    </main>
+    <custom-footer>
+    </custom-footer>
+</body>
+
+
+<script src="../script.js"></script>
+<script src="../Composants/Bouton-Primaire/btn-primary.js"></script>
+<script src="../Composants/Bouton-Accordeon/btn-accordeon.js"></script>
