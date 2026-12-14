@@ -58,6 +58,7 @@ class CustomFooter extends HTMLElement {
                             <a href="../Charte-Graphique/A1Pas.html">À 1 Pas</a>
                             <a href="../Charte-Graphique/Meyris.html">Meyris</a>
                             <a href="../Charte-Graphique/TapBreizh.html">Tap Breizh</a>
+                            <a href="../Charte-Graphique/Piuma.html">Piuma</a>
                         </div>
                         <div class="flex-direction-column" style="min-width:130px">
                             <a href="../ui-design.html">Ui Design</a>
@@ -76,6 +77,7 @@ class CustomFooter extends HTMLElement {
                             <a href="../Print/Affiche-Cse.html">Affiche CSE</a>
                             <a href="../Print/Agile-Tour.html">Agile Tour</a>
                             <a href="../Print/Cv-Scalian.html">CV Scalian</a>
+                            <a href="../Print/Print/HP&HxH.html">Poster Harry Potter</a>
                         </div>
                         <div class="flex-direction-column" style="min-width:130px">
                             <a href="../illustrations.html">Illustrations</a>

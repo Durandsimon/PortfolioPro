@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Connexion au fichier CSS -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../Composants/Bouton-Primaire/btn-primary.css">
+    <link rel="stylesheet" href="../Composants/Bouton-Accordeon/btn-accordeon.css">
+
+ </head>
+
+
+
+<body>
+    <custom-header
+        breadcrumb='[
+            {"name":"Home","url":"../index.html"},
+            {"name":"Print","url":"../print.html"}
+        ]'>
+    </custom-header>
+    <main class="flex-direction-column bloc gap40">
+        <div>
+            <section class="flex-direction-column gap40">
+                <h2>Affiche Harry Potter & Hunter x Hunter</h2>
+                <img class="box-img" src="../Images/HarryPotterHxH/tableau.jpg">
+                <custom-accordeon text="Description" icon="arrow_drop_down">
+                    <p>
+                        Création d'un poster crossover mêlant les univers de Harry Potter et Hunter x Hunter, 
+                        réalisé spécialement comme cadeau d'anniversaire pour un membre de ma famille.
+
+                    </p>      
+                </custom-accordeon> 
+                <div class="gap20 flex-direction-column">
+                    <img class="box-img" src="../Images/HarryPotterHxH/Design.png">
+                    <img class="box-img" src="../Images/HarryPotterHxH/croquis.jpg">
+                </div>
+            </section>          
+        </div>
+    </main>
+    <custom-footer>
+    </custom-footer>
+</body>
+
+
+<script src="../script.js"></script>
+<script src="../Composants/Bouton-Primaire/btn-primary.js"></script>
+<script src="../Composants/Bouton-Accordeon/btn-accordeon.js"></script>
