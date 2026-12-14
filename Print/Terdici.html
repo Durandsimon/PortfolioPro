@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Connexion au fichier CSS -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../Composants/Bouton-Primaire/btn-primary.css">
+    <link rel="stylesheet" href="../Composants/Bouton-Accordeon/btn-accordeon.css">
+
+ </head>
+
+
+
+<body>
+    <custom-header
+        breadcrumb='[
+            {"name":"Home","url":"../index.html"},
+            {"name":"Print","url":"../print.html"}
+        ]'>
+    </custom-header>
+    <main class="flex-direction-column bloc gap40">
+        <div>
+            <section class="flex-direction-column gap40">
+                <h2>Terdici</h2>
+                <img class="box-img" src="../Images/Terdici/mockup-panneau-usine.png">
+                <custom-accordeon text="Description" icon="arrow_drop_down">
+                    <p>
+                        Lors de mon expérience chez Terdici, 
+                        j'ai repensé la signalétique de plusieurs points de vente (devantures et totems) ainsi que la carte d'accueil de l'usine de Torcé. 
+                        Ce projet représentait un défi technique intéressant : trouver le juste équilibre entre la clarté des informations pratiques et l'impact esthétique.
+
+                    </p>      
+                </custom-accordeon> 
+                <div class="gap20 flex-direction-column">
+                    <img class="box-img" src="../Images/Terdici/devanture.jpg">
+                    <img class="box-img" src="../Images/Terdici/totem.jpg">
+                    <img class="box-img" src="../Images/Terdici/affichage.jpg">
+                    <img class="box-img" src="../Images/Terdici/panneau usine.jpg">
+                </div>
+            </section>          
+        </div>
+    </main>
+    <custom-footer>
+    </custom-footer>
+</body>
+
+
+<script src="../script.js"></script>
+<script src="../Composants/Bouton-Primaire/btn-primary.js"></script>
+<script src="../Composants/Bouton-Accordeon/btn-accordeon.js"></script>

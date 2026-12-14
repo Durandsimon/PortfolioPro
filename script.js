@@ -78,6 +78,7 @@ class CustomFooter extends HTMLElement {
                             <a href="../Print/Agile-Tour.html">Agile Tour</a>
                             <a href="../Print/Cv-Scalian.html">CV Scalian</a>
                             <a href="../Print/Print/HP&HxH.html">Poster Harry Potter</a>
+                            <a href="../Print/Print/Terdici.html">Terdici</a>
                         </div>
                         <div class="flex-direction-column" style="min-width:130px">
                             <a href="../illustrations.html">Illustrations</a>
